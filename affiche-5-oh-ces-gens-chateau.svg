@@ -17,40 +17,33 @@
   <path class="trait" stroke-width="6" d="M 431 500 L 431 250 A 130 130 0 0 1 691 250 L 691 500 Z"/>
 
   <g class="chateau">
-    <rect x="460" y="300" width="60" height="170"/>
-    <rect x="460" y="286" width="13" height="14"/>
-    <rect x="484" y="286" width="13" height="14"/>
-    <rect x="507" y="286" width="13" height="14"/>
-    <rect x="545" y="250" width="70" height="220"/>
-    <rect x="545" y="236" width="14" height="14"/>
-    <rect x="563" y="236" width="14" height="14"/>
-    <rect x="581" y="236" width="14" height="14"/>
-    <rect x="599" y="236" width="14" height="14"/>
-    <rect x="632" y="330" width="45" height="140"/>
-    <rect x="632" y="316" width="11" height="14"/>
-    <rect x="649" y="316" width="11" height="14"/>
-    <rect x="666" y="316" width="11" height="14"/>
-    <rect x="520" y="410" width="25" height="60"/>
-    <rect x="526" y="398" width="11" height="12"/>
-    <rect x="615" y="410" width="17" height="60"/>
-    <rect x="618" y="398" width="11" height="12"/>
+    <rect x="450" y="290" width="80" height="180"/>
+    <rect x="450" y="276" width="15" height="14"/>
+    <rect x="472" y="276" width="15" height="14"/>
+    <rect x="493" y="276" width="15" height="14"/>
+    <rect x="515" y="276" width="15" height="14"/>
+    <rect x="600" y="320" width="78" height="150"/>
+    <rect x="600" y="306" width="15" height="14"/>
+    <rect x="621" y="306" width="15" height="14"/>
+    <rect x="642" y="306" width="15" height="14"/>
+    <rect x="663" y="306" width="15" height="14"/>
   </g>
 
-  <path class="fenetre" d="M 484 400 L 484 386 A 6 6 0 0 1 496 386 L 496 400 Z"/>
-  <path class="fenetre" d="M 568 330 L 568 314 A 7 7 0 0 1 582 314 L 582 330 Z"/>
-  <path class="fenetre" d="M 568 395 L 568 379 A 7 7 0 0 1 582 379 L 582 395 Z"/>
-  <path class="fenetre" d="M 649 412 L 649 400 A 5 5 0 0 1 659 400 L 659 412 Z"/>
+  <path class="chateau" d="M 530 470 L 530 405 L 545 412 L 558 402 L 572 410 L 585 400 L 600 408 L 600 470 Z"/>
 
-  <path class="fenetre" d="M 522 470 L 522 448 A 11 11 0 0 1 544 448 L 544 470 Z"/>
+  <rect class="fenetre" x="486" y="345" width="10" height="24"/>
+  <rect class="fenetre" x="486" y="402" width="10" height="24"/>
+  <rect class="fenetre" x="634" y="372" width="10" height="24"/>
+  <rect class="fenetre" x="634" y="422" width="10" height="24"/>
 
-  <line x1="580" y1="236" x2="580" y2="206" stroke="#3E2B1F" stroke-width="3"/>
-  <path d="M 580 206 L 606 214 L 580 222 Z" fill="#C1442E"/>
+  <line x1="639" y1="306" x2="639" y2="276" stroke="#3E2B1F" stroke-width="3"/>
+  <path d="M 639 276 L 663 284 L 639 292 Z" fill="#C1442E"/>
 
-  <path class="trait" d="M 445 470 L 677 470 M 460 480 L 455 490 M 520 480 L 515 490 M 590 480 L 585 490 M 650 480 L 645 490"/>
+  <path class="trait" d="M 440 470 L 685 470 M 460 480 L 455 490 M 520 480 L 515 490 M 590 480 L 585 490 M 655 480 L 650 490"/>
 
-  <path class="chateau" d="M 448 470 A 17 17 0 0 1 482 470 Z"/>
-  <path class="chateau" d="M 548 470 A 21 21 0 0 1 590 470 Z"/>
-  <path class="chateau" d="M 636 470 A 15 15 0 0 1 666 470 Z"/>
+  <path class="chateau" d="M 455 470 A 18 18 0 0 1 491 470 Z"/>
+  <path class="chateau" d="M 542 470 A 21 21 0 0 1 584 470 Z"/>
+  <path class="chateau" d="M 645 470 A 15 15 0 0 1 675 470 Z"/>
 
   <text x="561" y="630" font-size="105" text-anchor="middle">Oh, ces gens !!</text>
 
