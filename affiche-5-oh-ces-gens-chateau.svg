@@ -7,6 +7,7 @@
       .chateau { fill: #F5EFE0; stroke: #3E2B1F; stroke-width: 4; }
       .trait { fill: none; stroke: #3E2B1F; stroke-width: 4; stroke-linecap: round; }
       .fenetre { fill: #F5EFE0; stroke: #3E2B1F; stroke-width: 3; }
+      .arbre { fill: #F5EFE0; stroke: #3E2B1F; stroke-width: 3.5; }
     </style>
   </defs>
 
@@ -22,28 +23,31 @@
     <rect x="472" y="276" width="15" height="14"/>
     <rect x="493" y="276" width="15" height="14"/>
     <rect x="515" y="276" width="15" height="14"/>
-    <rect x="600" y="320" width="78" height="150"/>
-    <rect x="600" y="306" width="15" height="14"/>
-    <rect x="621" y="306" width="15" height="14"/>
-    <rect x="642" y="306" width="15" height="14"/>
-    <rect x="663" y="306" width="15" height="14"/>
+    <rect x="600" y="290" width="78" height="180"/>
+    <rect x="600" y="276" width="15" height="14"/>
+    <rect x="621" y="276" width="15" height="14"/>
+    <rect x="642" y="276" width="15" height="14"/>
+    <rect x="663" y="276" width="15" height="14"/>
   </g>
 
   <path class="chateau" d="M 530 470 L 530 405 L 545 412 L 558 402 L 572 410 L 585 400 L 600 408 L 600 470 Z"/>
 
   <rect class="fenetre" x="486" y="345" width="10" height="24"/>
   <rect class="fenetre" x="486" y="402" width="10" height="24"/>
-  <rect class="fenetre" x="634" y="372" width="10" height="24"/>
-  <rect class="fenetre" x="634" y="422" width="10" height="24"/>
+  <rect class="fenetre" x="634" y="350" width="10" height="24"/>
+  <rect class="fenetre" x="634" y="408" width="10" height="24"/>
 
-  <line x1="639" y1="306" x2="639" y2="276" stroke="#3E2B1F" stroke-width="3"/>
-  <path d="M 639 276 L 663 284 L 639 292 Z" fill="#C1442E"/>
+  <line x1="639" y1="276" x2="639" y2="246" stroke="#3E2B1F" stroke-width="3"/>
+  <path d="M 639 246 L 663 254 L 639 262 Z" fill="#C1442E"/>
 
-  <path class="trait" d="M 440 470 L 685 470 M 460 480 L 455 490 M 520 480 L 515 490 M 590 480 L 585 490 M 655 480 L 650 490"/>
+  <path class="trait" d="M 440 470 L 685 470 M 520 480 L 515 490 M 615 480 L 610 490"/>
 
-  <path class="chateau" d="M 455 470 A 18 18 0 0 1 491 470 Z"/>
-  <path class="chateau" d="M 542 470 A 21 21 0 0 1 584 470 Z"/>
-  <path class="chateau" d="M 645 470 A 15 15 0 0 1 675 470 Z"/>
+  <g class="arbre">
+    <path d="M 445 470 A 12 12 0 0 1 455 448 A 14 14 0 0 1 477 438 A 13 13 0 0 1 498 448 A 11 11 0 0 1 508 470 Z"/>
+    <path d="M 552 470 C 540 442 540 402 562 372 C 584 402 584 442 572 470 Z"/>
+    <path d="M 636 470 A 12 12 0 0 1 648 444 A 14 14 0 0 1 672 440 A 11 11 0 0 1 686 470 Z"/>
+  </g>
+  <path class="trait" stroke-width="3" d="M 466 470 Q 474 452 472 440 M 562 462 Q 556 430 564 396 M 660 470 Q 668 452 664 436"/>
 
   <text x="561" y="630" font-size="105" text-anchor="middle">Oh, ces gens !!</text>
 
