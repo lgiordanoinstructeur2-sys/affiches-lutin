@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1122 794">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Leckerli+One&amp;family=Cormorant+Garamond:wght@500;600&amp;display=swap');
+      text { font-family: 'Leckerli One', cursive; fill: #3E2B1F; }
+      .mention { font-family: 'Cormorant Garamond', serif; letter-spacing: 3px; }
+      .chateau { fill: #F5EFE0; stroke: #3E2B1F; stroke-width: 4; }
+      .trait { fill: none; stroke: #3E2B1F; stroke-width: 4; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <rect width="1122" height="794" fill="#F5EFE0"/>
+  <rect x="36" y="36" width="1050" height="722" fill="none" stroke="#C1442E" stroke-width="12"/>
+  <rect x="58" y="58" width="1006" height="678" fill="none" stroke="#C1442E" stroke-width="3"/>
+
+  <path class="trait" stroke-width="6" d="M 431 500 L 431 250 A 130 130 0 0 1 691 250 L 691 500 Z"/>
+
+  <g class="chateau">
+    <rect x="455" y="330" width="62" height="140"/>
+    <rect x="455" y="316" width="13" height="14"/>
+    <rect x="480" y="316" width="13" height="14"/>
+    <rect x="505" y="316" width="13" height="14"/>
+    <rect x="527" y="290" width="100" height="180"/>
+    <rect x="527" y="276" width="16" height="14"/>
+    <rect x="555" y="276" width="16" height="14"/>
+    <rect x="583" y="276" width="16" height="14"/>
+    <rect x="611" y="276" width="16" height="14"/>
+    <rect x="627" y="380" width="50" height="90"/>
+    <rect x="627" y="366" width="12" height="14"/>
+    <rect x="646" y="366" width="12" height="14"/>
+    <rect x="665" y="366" width="12" height="14"/>
+  </g>
+  <path class="trait" stroke-width="3" d="M 568 388 L 568 372 A 9 9 0 0 1 586 372 L 586 388 Z"/>
+  <line x1="577" y1="276" x2="577" y2="246" stroke="#3E2B1F" stroke-width="3"/>
+  <path d="M 577 246 L 607 254 L 577 262 Z" fill="#C1442E"/>
+  <path class="trait" d="M 445 470 L 677 470 M 460 480 L 455 490 M 520 480 L 515 490 M 590 480 L 585 490 M 650 480 L 645 490"/>
+
+  <text x="561" y="630" font-size="105" text-anchor="middle">Oh, ces gens !!</text>
+
+  <text class="mention" x="561" y="712" font-size="27" text-anchor="middle" fill="#3E2B1F">&#171; Virginie &#8212; haut lieu de la bienveillance des gens &#187;</text>
+</svg>

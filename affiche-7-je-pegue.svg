@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1122 794">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Leckerli+One&amp;family=Cormorant+Garamond:wght@500;600&amp;display=swap');
+      text { font-family: 'Leckerli One', cursive; fill: #3E2B1F; }
+      .mention { font-family: 'Cormorant Garamond', serif; letter-spacing: 3px; }
+    </style>
+  </defs>
+
+  <rect width="1122" height="794" fill="#F5EFE0"/>
+  <rect x="36" y="36" width="1050" height="722" fill="none" stroke="#6B7A3A" stroke-width="12"/>
+  <rect x="58" y="58" width="1006" height="678" fill="none" stroke="#6B7A3A" stroke-width="3"/>
+
+  <g>
+    <rect x="244" y="270" width="56" height="30" rx="6" fill="#3E2B1F"/>
+    <rect x="254" y="300" width="36" height="72" fill="#3E2B1F"/>
+    <rect x="197" y="370" width="150" height="290" rx="28" fill="#3E2B1F"/>
+    <path transform="translate(272 515)" fill="#E8B33A" d="M 0 -40 L 9.4 -12.9 L 38 -12.4 L 15.2 4.9 L 23.5 32.4 L 0 16 L -23.5 32.4 L -15.2 4.9 L -38 -12.4 L -9.4 -12.9 Z"/>
+  </g>
+
+  <text x="700" y="480" font-size="120" text-anchor="middle">Je p&#232;gue !!</text>
+
+  <text class="mention" x="561" y="712" font-size="27" text-anchor="middle" fill="#3E2B1F">&#171; Virginie &#8212; haut lieu de la bienveillance des gens &#187;</text>
+</svg>

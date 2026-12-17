@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1122 794">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Leckerli+One&amp;family=Cormorant+Garamond:wght@500;600&amp;display=swap');
+      text { font-family: 'Leckerli One', cursive; fill: #3E2B1F; }
+      .mention { font-family: 'Cormorant Garamond', serif; letter-spacing: 3px; }
+    </style>
+  </defs>
+
+  <rect width="1122" height="794" fill="#F5EFE0"/>
+  <rect x="36" y="36" width="1050" height="722" fill="none" stroke="#C1442E" stroke-width="12"/>
+  <rect x="58" y="58" width="1006" height="678" fill="none" stroke="#C1442E" stroke-width="3"/>
+
+  <g transform="rotate(-4 270 560)">
+    <circle cx="270" cy="415" r="27" fill="#3E2B1F"/>
+    <path d="M 270 372 L 302 416 L 238 416 Z" fill="#3E2B1F"/>
+    <path d="M 252 448 L 288 448 L 330 680 L 210 680 Z" fill="#3E2B1F"/>
+  </g>
+
+  <text x="660" y="390" font-size="100" text-anchor="middle">Oh, le</text>
+  <text x="660" y="505" font-size="100" text-anchor="middle">coquinou !!!</text>
+
+  <text class="mention" x="561" y="712" font-size="27" text-anchor="middle" fill="#3E2B1F">&#171; Virginie &#8212; haut lieu de la bienveillance des gens &#187;</text>
+</svg>

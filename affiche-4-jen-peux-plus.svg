@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1122 794">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Leckerli+One&amp;family=Cormorant+Garamond:wght@500;600&amp;display=swap');
+      text { font-family: 'Leckerli One', cursive; fill: #3E2B1F; }
+      .mention { font-family: 'Cormorant Garamond', serif; letter-spacing: 3px; }
+    </style>
+  </defs>
+
+  <rect width="1122" height="794" fill="#F5EFE0"/>
+  <rect x="36" y="36" width="1050" height="722" fill="none" stroke="#6B7A3A" stroke-width="12"/>
+  <rect x="58" y="58" width="1006" height="678" fill="none" stroke="#6B7A3A" stroke-width="3"/>
+
+  <text x="561" y="370" font-size="100" text-anchor="middle">J'en peux plus,</text>
+  <text x="561" y="490" font-size="100" text-anchor="middle">des gens !!</text>
+
+  <g>
+    <path d="M 950 700 Q 938 660 948 630 Q 958 600 944 578 L 962 578 Q 976 604 966 634 Q 956 664 968 700 Z" fill="#3E2B1F"/>
+    <circle cx="905" cy="555" r="46" fill="#6B7A3A"/>
+    <circle cx="962" cy="520" r="55" fill="#6B7A3A"/>
+    <circle cx="1015" cy="565" r="42" fill="#6B7A3A"/>
+    <circle cx="918" cy="548" r="6" fill="#3E2B1F"/>
+    <circle cx="975" cy="512" r="6" fill="#3E2B1F"/>
+    <circle cx="1008" cy="560" r="6" fill="#3E2B1F"/>
+    <circle cx="950" cy="540" r="6" fill="#3E2B1F"/>
+  </g>
+
+  <text class="mention" x="561" y="712" font-size="27" text-anchor="middle" fill="#3E2B1F">&#171; Virginie &#8212; haut lieu de la bienveillance des gens &#187;</text>
+</svg>

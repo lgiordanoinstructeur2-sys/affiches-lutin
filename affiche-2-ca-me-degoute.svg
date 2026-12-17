@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1122 794">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Leckerli+One&amp;family=Cormorant+Garamond:wght@500;600&amp;display=swap');
+      text { font-family: 'Leckerli One', cursive; fill: #3E2B1F; }
+      .mention { font-family: 'Cormorant Garamond', serif; letter-spacing: 3px; }
+    </style>
+  </defs>
+
+  <rect width="1122" height="794" fill="#F5EFE0"/>
+  <rect x="36" y="36" width="1050" height="722" fill="none" stroke="#6B7A3A" stroke-width="12"/>
+  <rect x="58" y="58" width="1006" height="678" fill="none" stroke="#6B7A3A" stroke-width="3"/>
+
+  <text x="561" y="450" font-size="118" text-anchor="middle">&#199;a me d&#233;go&#251;te !!</text>
+
+  <g transform="rotate(-8 965 175)">
+    <rect x="880" y="120" width="170" height="112" rx="18" fill="#6B7A3A"/>
+    <rect x="894" y="134" width="142" height="84" rx="10" fill="none" stroke="#F5EFE0" stroke-width="3"/>
+    <text x="951" y="192" font-size="34" text-anchor="middle" fill="#F5EFE0" font-family="'Cormorant Garamond', serif" letter-spacing="2">72%</text>
+  </g>
+
+  <text class="mention" x="561" y="712" font-size="27" text-anchor="middle" fill="#3E2B1F">&#171; Virginie &#8212; haut lieu de la bienveillance des gens &#187;</text>
+</svg>
